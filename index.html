@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nasr eddine Benabdellah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF2F7;--surface:#fff;--ink:#14213D;--muted:#51607A;--line:#C9D3E3;--accent:#2B50FF;--on-accent:#fff;--hl:#FFB000;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1524;--surface:#152036;--ink:#E7EDF8;--muted:#9AA9C4;--line:#2A3A5A;--accent:#8CA5FF;--on-accent:#0D1524;--hl:#FFC233;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D1524;--surface:#152036;--ink:#E7EDF8;--muted:#9AA9C4;--line:#2A3A5A;--accent:#8CA5FF;--on-accent:#0D1524;--hl:#FFC233;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:800;margin-bottom:20px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 8px}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px;flex-wrap:wrap}
+.bar nav{display:flex;gap:18px;flex-wrap:wrap}
+.bar nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.bar nav a:hover{color:var(--accent)}
+button,.btn{font:600 16px "Instrument Sans",system-ui,sans-serif;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:10px 18px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.main:hover{filter:brightness(1.1);background:var(--accent);color:var(--on-accent)}
+.hero{position:relative;padding:36px 0 24px}
+.hero::before{content:"";position:absolute;inset:0 -20px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;opacity:.55;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);z-index:-1}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.02em}
+.tag{font-size:1.2rem;color:var(--muted);max-width:30ch;margin:18px 0 24px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.lab{display:block;font-weight:600;font-size:.9rem;color:var(--muted);margin:14px 0 4px}
+input,textarea{width:100%;font:500 18px ui-monospace,Menlo,Consolas,monospace;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:10px 12px}
+textarea{font:400 16px "Instrument Sans",system-ui,sans-serif;min-height:96px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--accent);outline:none}
+input[aria-invalid="true"]{border-color:#D6336C}
+.hint{font-size:.9rem;color:var(--muted);margin:12px 0 0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:0}
+dt{color:var(--muted)}dd{margin:0;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chips button{padding:6px 14px;border-radius:99px;border-width:1.5px;font-size:15px}
+.chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--accent)}
+details[open] summary::after{content:"\2212"}
+details p{margin:0;padding:0 20px 8px}
+details .sk{padding:4px 20px 18px;color:var(--muted);font-size:.95rem}
+.pill{display:inline-block;border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:4px 14px;margin:0 8px 8px 0;font-weight:600;font-size:.95rem}
+.lang{margin-bottom:14px}
+.lang b{display:flex;justify-content:space-between}
+.seg{display:flex;gap:4px;margin-top:6px}
+.seg i{flex:1;height:8px;border-radius:4px;background:var(--line)}
+.seg i.on{background:var(--accent)}
+#rpn{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:1.15rem;margin:12px 0 0;min-height:1.6em;color:var(--accent);word-break:break-all}
+[hidden]{display:none!important}
+#chat{display:flex;flex-direction:column;gap:8px;margin-bottom:14px;max-height:320px;overflow:auto}
+.m{padding:10px 14px;border-radius:12px;max-width:85%}
+.m.u{align-self:flex-end;background:var(--accent);color:var(--on-accent)}
+.m.b{background:var(--bg);border:1px solid var(--line)}
+.pr{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.pr span{color:var(--muted)}
+#qt{font:800 clamp(1.8rem,4.5vw,3rem)/1.15 "Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;letter-spacing:-.01em;margin:0 0 16px;min-height:3.5em}
+#qa{color:var(--muted);margin:0 0 24px;opacity:0}
+.w{display:inline-block;opacity:0;transform:translateY(.4em);animation:up .5s ease forwards}
+#qa.in{animation:up .5s ease forwards}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.w,#qa.in{animation:none;opacity:1;transform:none}#qa{opacity:1}}
+footer{padding:48px 0 40px;color:var(--muted);font-size:.95rem}
+@media (max-width:800px){.grid,.two{grid-template-columns:1fr}.grid{gap:28px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <b style="font-family:'Bricolage Grotesque',sans-serif;font-size:1.15rem">N. Benabdellah</b>
+    <nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#quote">Quote</a><a href="#contact">Contact</a></nav>
+    <button id="theme" type="button" aria-label="Switch light or dark theme">Dark mode</button>
+  </header>
+
+  <main>
+  <div class="hero">
+    <div class="grid">
+      <div>
+        <h1>Nasr eddine Benabdellah</h1>
+        <p class="tag">Applied Computer Science student at Wrocław University of Science and Technology. I like building things close to the machine.</p>
+        <div class="row"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="card" aria-labelledby="convh">
+        <h3 id="convh" style="font-size:1.3rem">Number base converter</h3>
+        <p class="hint" style="margin-top:6px">The idea behind my 8086 calculator. Type in any box. It starts with 2006, the year I was born.</p>
+        <label class="lab" for="dec">Decimal</label><input id="dec" inputmode="numeric" autocomplete="off" value="2006">
+        <label class="lab" for="bin">Binary</label><input id="bin" autocomplete="off" value="11111010110">
+        <label class="lab" for="hex">Hexadecimal</label><input id="hex" autocomplete="off" value="7D6">
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="two">
+      <dl>
+        <dt>Age</dt><dd id="age">20</dd>
+        <dt>Born in</dt><dd>Algiers, Algeria</dd>
+        <dt>Lives in</dt><dd>Wrocław, Poland</dd>
+        <dt>Nationality</dt><dd>Algerian</dd>
+        <dt>Studying</dt><dd>Applied Computer Science, Wrocław University of Science and Technology</dd>
+      </dl>
+      <div>
+        <h3 style="font-size:1.25rem;margin-bottom:8px">Education</h3>
+        <p style="margin:0"><b>Applied Computer Science</b><br>Wrocław University of Science and Technology (Politechnika Wrocławska)<br><span style="color:var(--muted)">Currently enrolled</span></p>
+        <p style="margin:12px 0 0"><b>Baccalaureate in Mathematics and Technical Sciences</b><br>Al Akid Amirouche Ait Hamouda High School, Algiers<br><span style="color:var(--muted)">2021 to 2024, EQF level 4</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card" style="margin-bottom:24px">
+      <h3 style="font-size:1.25rem">Infix to postfix converter</h3>
+      <p class="hint" style="margin-top:6px">A live version of my C parser. Type an expression, such as <code>(a+b)*c-d/e</code>.</p>
+      <label class="lab" for="inf">Infix expression</label><input id="inf" autocomplete="off" value="(a+b)*c-d/e">
+      <p id="rpn" aria-live="polite"></p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+    <div id="list"></div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="two">
+      <div id="skillbox" style="grid-column:1/-1"></div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="card" style="padding:32px 24px">
+      <p id="qt" aria-live="polite"></p>
+      <p id="qa"></p>
+      <button type="button" id="qn">Show another quote</button>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="two">
+      <div>
+        <p style="margin-top:0">Open to internships, projects, and study groups. Write or call.</p>
+        <div class="row">
+          <a class="btn main" href="mailto:nasereddine935@gmail.com">Email me</a>
+          <a class="btn" href="tel:+48786655566">Call +48 786 655 566</a>
+          <button type="button" id="copy">Copy email</button>
+          <a class="btn" id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
+        </div>
+        <p class="hint" id="copied" role="status"></p>
+      </div>
+      <div class="card">
+        <label class="lab" for="nm" style="margin-top:0">Your name</label><input id="nm" style="font-family:'Instrument Sans',sans-serif;font-size:16px" autocomplete="name">
+        <label class="lab" for="msg">Message</label><textarea id="msg"></textarea>
+        <p style="margin:14px 0 0"><button type="button" id="send" class="btn main">Send by email</button></p>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer>© 2026 Nasr eddine Benabdellah. Wrocław, Poland.</footer>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+/* theme */
+const root=document.documentElement,tb=$('#theme');
+const dark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+const paint=()=>{tb.textContent=dark()?'Light mode':'Dark mode'};
+try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
+paint();
+tb.onclick=()=>{const n=dark()?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}paint()};
+
+/* age */
+(()=>{const b=new Date(2006,1,13),n=new Date();let a=n.getFullYear()-b.getFullYear();if(n<new Date(n.getFullYear(),1,13))a--;$('#age').textContent=a+' years old'})();
+
+/* base converter */
+const F={dec:[10,/^[0-9]+$/],bin:[2,/^[01]+$/],hex:[16,/^[0-9a-fA-F]+$/]};
+Object.keys(F).forEach(k=>{const el=$('#'+k);el.addEventListener('input',()=>{
+  const v=el.value.trim(),[r,re]=F[k];
+  if(!v){Object.keys(F).forEach(j=>{$('#'+j).value='';$('#'+j).removeAttribute('aria-invalid')});return}
+  if(!re.test(v)||v.length>13){el.setAttribute('aria-invalid','true');return}
+  el.removeAttribute('aria-invalid');const n=parseInt(v,r);
+  Object.keys(F).forEach(j=>{const o=$('#'+j);o.removeAttribute('aria-invalid');if(j!==k)o.value=n.toString(F[j][0]).toUpperCase()})
+})});
+
+/* infix to postfix (shunting-yard) */
+function post(s){
+  const t=s.match(/[A-Za-z0-9.]+|[-+*\/^()]/g)||[],p={'+':1,'-':1,'*':2,'/':2,'^':3},out=[],st=[];
+  for(const x of t){
+    if(/^[A-Za-z0-9.]+$/.test(x))out.push(x);
+    else if(x==='(')st.push(x);
+    else if(x===')'){while(st.length&&st[st.length-1]!=='(')out.push(st.pop());if(!st.length)return null;st.pop()}
+    else{while(st.length&&st[st.length-1]!=='('&&(p[st[st.length-1]]>p[x]||(p[st[st.length-1]]===p[x]&&x!=='^')))out.push(st.pop());st.push(x)}
+  }
+  while(st.length){const o=st.pop();if(o==='(')return null;out.push(o)}
+  return out.join(' ')
+}
+const runRpn=()=>{const v=$('#inf').value.trim(),r=v?post(v):'';$('#rpn').textContent=v?(r===null?'Check your parentheses.':r):'Type an expression above.'};
+$('#inf').addEventListener('input',runRpn);runRpn();
+
+/* projects */
+const P=[
+ ['Mini calculator in 8086 Assembly','low','Built a working calculator that does arithmetic in binary, decimal, and hexadecimal. It taught me how software talks to the CPU.','Assembly, logic'],
+ ['Algebraic expression parser','low','A C program that turns infix expressions into postfix (Reverse Polish Notation). It uses stacks and arrays to handle operator precedence and nested parentheses.','C, stacks, arrays'],
+ ['Student transport app for Algiers','soft','Designed a mobile app concept and a high-fidelity interactive prototype with live GPS maps, schedule sync, and delay alerts. Back-end logic uses arrays for routes and queues for tickets.','Prototyping, data structures'],
+ ['Cinema directory and analytics tool','soft','A Java application that catalogs films, sorts them by rating and date, and filters them by genre and “admiration” score.','Java, OOP, sorting'],
+ ['Networking','net','Crimped RJ45 connectors on CAT5e and CAT6 cable, wired to the T568A and T568B standards for straight-through and crossover cables, then tested each one for continuity and pin-out.','Hardware, troubleshooting'],
+ ['Data analysis in Excel','data','Analyzed several datasets with SUM, AVERAGE, and IF logic. Built 7+ charts, including histograms and bar charts, and wrote a report on every formula used.','Excel, statistics'],
+ ['Academic document in LaTeX','docs','A structured technical document with chapters, automatic tables of contents and figures, footnotes, and BibTeX citations.','LaTeX, technical writing']
+];
+const C=[['all','All'],['low','Low-level'],['soft','Software'],['net','Networking'],['data','Data'],['docs','Writing']];
+let cur='all';
+const PS=['Calculator for binary, decimal, and hex','C tool that converts infix to postfix','Student transport app prototype','Java movie catalog with sorting and filters','Networking fundamentals and hardware','Advanced Excel for data analysis','Technical document with BibTeX citations'];
+function draw(){
+  $('#chips').innerHTML=C.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]===cur}">${c[1]}</button>`).join('');
+  $('#list').innerHTML=P.filter(p=>cur==='all'||p[1]===cur).map(p=>`<div class="pr"><b>${p[0]}</b><span>${PS[P.indexOf(p)]}</span></div>`).join('');
+}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;draw()}});
+draw();
+
+/* skills + languages */
+$('#skillbox').innerHTML='<h3 style="font-size:1.25rem;margin-bottom:12px">Skills</h3>'+
+ ['C','Java','Object-oriented programming','Assembly (basics)','Data science and machine learning algorithms','Operating systems','SQL (basics)','LaTeX (basics)','Microsoft Excel','Microsoft PowerPoint','Communication'].map(s=>`<span class="pill">${s}</span>`).join('');
+if(false){const KB=[
+ [['study','university','politechnika','polytechnic','school','degree','enrolled','education','student'],'I’m studying Applied Computer Science at Wrocław University of Science and Technology (Politechnika Wrocławska). Before that I finished a baccalaureate in Mathematics and Technical Sciences in Algiers.'],
+ [['which project','best project','recommend','favorite','favourite','proud','show me'],'Start with the infix to postfix converter in the Projects section. It’s a live version of my C parser, so you can try it yourself. For low-level work, look at my 8086 Assembly calculator.'],
+ [['project','built','made','portfolio','work'],'I’ve built an 8086 Assembly calculator, a C expression parser, a student transport app prototype, a Java cinema directory, network cables, Excel analyses, and a LaTeX document. Open any of them in the Projects section.'],
+ [['assembly','8086','calculator','cpu'],'My calculator runs on 8086 Assembly and does arithmetic in binary, decimal, and hexadecimal. Try the base converter at the top of this page.'],
+ [['parser','postfix','infix','rpn','compiler','stack'],'My C parser converts infix expressions to postfix using stacks and arrays. You can test it in the Projects section.'],
+ [['java','oop','object','cinema','movie'],'I used Java and object-oriented design to build a cinema directory that sorts films by rating and date and filters them by genre.'],
+ [['network','ethernet','cable','rj45','hardware'],'I’ve made and tested Ethernet cables with RJ45 connectors on CAT5e and CAT6, using the T568A and T568B standards.'],
+ [['excel','data','statistic','chart','analysis','analytics'],'I’ve analyzed datasets in Excel with SUM, AVERAGE, and IF logic and built over seven charts, with a written report on the methods.'],
+ [['latex','bibtex','writing','document'],'I write technical documents in LaTeX, with automatic tables of contents, figures, footnotes, and BibTeX citations.'],
+ [['skill','language','programming','know','tech','stack','tools'],'I work in C and Java, with Assembly basics and object-oriented design. I also know data structures, operating systems, machine learning basics, SQL, LaTeX, and Excel.'],
+ [['contact','email','phone','call','hire','reach','linkedin','internship'],'You can email me at nasereddine935@gmail.com or call +48 786 655 566. The Contact section below has buttons for both.'],
+ [['age','old','born','birth'],'I’m '+$('#age').textContent+', born in Algiers.'],
+ [['where','live','city','poland','wroclaw','wrocław','location'],'I live in Wrocław, Poland, and I was born in Algiers, Algeria.'],
+ [['hello','hi ','hey','who are'],'Hi! I’m Nasr eddine, an Applied Computer Science student in Wrocław. Ask me anything about my studies, projects, or skills.']
+];
+const chat=$('#chat');
+function say(t,c){const d=document.createElement('div');d.className='m '+c;d.textContent=t;chat.appendChild(d);chat.scrollTop=chat.scrollHeight}
+function ask(q){q=q.trim();if(!q)return;say(q,'u');const l=q.toLowerCase()+' ';let best=null,bs=0;
+ KB.forEach(e=>{const s=e[0].filter(k=>l.includes(k)).length;if(s>bs){bs=s;best=e}});
+ setTimeout(()=>say(best?best[1]:'I don’t know that one yet. Try asking about my studies, projects, skills, or how to contact me.','b'),250)}
+say('Hi! Ask me about my studies, projects, or skills.','b');
+['What do you study?','Which project should I look at?','What are your skills?','How can I contact you?'].forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>ask(t);$('#qs').appendChild(b)});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){ask(e.target.value);e.target.value=''}});
+}
+
+/* profile fit checker */
+const SK=[['C',['c','c language']],['Java',['java']],['Object-oriented programming',['oop','object-oriented','object oriented']],['Assembly',['assembly','asm','x86']],['Data structures',['data structure','data structures','algorithm','algorithms']],['Machine learning',['machine learning','data science','ml']],['SQL',['sql','database']],['LaTeX',['latex']],['Excel',['excel','spreadsheet']],['PowerPoint',['powerpoint','presentation']],['Networking',['network','networking','ethernet','tcp']],['Operating systems',['operating system','operating systems','linux']]];
+const esc=k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+if($('#jd'))$('#jd').addEventListener('input',()=>{const t=$('#jd').value,f=$('#fit');if(!t.trim()){f.innerHTML='';return}
+ const hit=SK.filter(s=>s[1].some(k=>new RegExp('(^|[^a-z0-9+#])'+esc(k)+'($|[^a-z0-9+#])','i').test(t)));
+ f.innerHTML=hit.length?`<p style="margin:0 0 10px">I match <b>${hit.length}</b> of ${SK.length} skills in this description:</p>`+hit.map(h=>`<span class="pill">${h[0]}</span>`).join(''):'<p style="margin:0">No direct matches yet. I learn fast, so write to me anyway.</p>'});
+
+/* animated quote */
+const QU=[['Talk is cheap. Show me the code.','Linus Torvalds'],['First, solve the problem. Then, write the code.','John Johnson'],['Make it work, make it right, make it fast.','Kent Beck'],['Simplicity is prerequisite for reliability.','Edsger W. Dijkstra'],['Programs must be written for people to read.','Harold Abelson']];
+let qi=0;
+function showQ(){const t=QU[qi][0],a=$('#qa'),n=t.split(' ');
+ $('#qt').innerHTML=n.map((w,i)=>`<span class="w" style="animation-delay:${i*80}ms">${w}</span>`).join(' ');
+ a.textContent='— '+QU[qi][1];a.classList.remove('in');void a.offsetWidth;a.style.animationDelay=(n.length*80+150)+'ms';a.classList.add('in')}
+$('#qn').onclick=()=>{qi=(qi+1+Math.floor(Math.random()*(QU.length-1)))%QU.length;showQ()};
+showQ();
+
+/* linkedin: paste your profile URL between the quotes */
+const LINKEDIN='https://www.linkedin.com/in/nasreddine-benabdellah-85b002377/';
+if(LINKEDIN){const a=$('#li');a.href=LINKEDIN;a.hidden=false}
+
+/* contact */
+$('#copy').onclick=async()=>{const m=$('#copied');try{await navigator.clipboard.writeText('nasereddine935@gmail.com');m.textContent='Email copied.'}catch(e){m.textContent='Copy failed. Email: nasereddine935@gmail.com'}};
+$('#send').onclick=()=>{const n=$('#nm').value.trim(),m=$('#msg').value.trim();
+  location.href='mailto:nasereddine935@gmail.com?subject='+encodeURIComponent('Message from '+(n||'your website'))+'&body='+encodeURIComponent(m)};
+</script>
+</body>
+</html>
